@@ -1,0 +1,1 @@
+export const RenderError = ({error})=><div style={{color: "red", textAlign:"center", marginTop:10}}>{error}</div>

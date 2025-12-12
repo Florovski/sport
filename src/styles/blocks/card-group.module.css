@@ -1,0 +1,112 @@
+.section {
+	padding: 150px 0;
+  }
+  
+  .section-header {
+	margin: 0 auto;
+	margin-bottom: 50px;
+  
+	max-width: 800px;
+	width: 100%;
+  
+	text-align: center;
+  }
+  
+  .section-header-groups {
+	max-width: 570px;
+  }
+  
+  .section-title {
+	font-family: var(--font-accent); /* Замените на реальное значение переменной, если используете */
+	font-weight: 700;
+	color: var(--accent); /* Замените на реальное значение переменной, если используете */
+	font-size: clamp(3rem, 1.909rem + 5.45vw, 6rem); /* 96px - 48px */
+	letter-spacing: 0.08em;
+  }
+  
+  .section-header p {
+	font-size: 16px;
+	line-height: 2;
+  }
+  
+  .section-groups-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 50px 32px;
+  }
+  
+  @media (max-width: 1200px) {
+	.section-groups-grid {
+	  grid-template-columns: repeat(3, 1fr);
+	  gap: 80px 32px;
+	}
+  }
+  
+  @media (max-width: 800px) {
+	.section {
+	  padding: 100px 0;
+	}
+  
+	.section-groups-grid {
+	  gap: 60px 32px;
+	}
+  }
+  
+  @media (max-width: 600px) {
+	.section {
+	  padding: 80px 0;
+	}
+  
+	.section-header {
+	  margin-bottom: 30px;
+	}
+  
+	.section-header p {
+	  font-size: 14px;
+	}
+  
+	.section-groups-grid {
+	  grid-template-columns: repeat(2, 1fr);
+	  gap: 60px 20px;
+	}
+  }
+  
+  @media (max-width: 380px) {
+	.section-groups-grid {
+	  grid-template-columns: 1fr;
+	  gap: 60px 20px;
+	  justify-items: center;
+	}
+  }
+  
+  .card-group-img {
+	margin-bottom: 25px;
+	border-radius: 20px;
+	box-shadow: 0 4px 15px 0 rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-group-title {
+	font-family: var(--font-accent); /* Замените на реальное значение переменной, если используете */
+	font-weight: 700;
+	font-size: 43px;
+	letter-spacing: 0.07em;
+	color: var(--accent); /* Замените на реальное значение переменной, если используете */
+  }
+  
+  @media (max-width: 1200px) {
+	.card-group-title {
+	  font-size: 36px;
+	}
+  }
+  
+  @media (max-width: 800px) {
+	.card-group-title {
+	  font-size: 26px;
+	}
+  }
+  
+  @media (max-width: 380px) {
+	.card-group-title {
+	  text-align: center;
+	}
+  }

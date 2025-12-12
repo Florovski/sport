@@ -1,0 +1,83 @@
+.profile-container {
+  background-color: #1f2a32;
+  color: #000000;
+  font-family: sans-serif;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ }
+
+ .profile-card {
+  display: flex;
+  justify-content: space-around;
+  width: 80%;
+  height: 300px;
+  margin-top: 40px;
+ }
+
+ .card-section {
+  background-color: #bbbbbb;
+  padding: 20px;
+  border-radius: 40px;
+  width: 45%;
+  box-shadow: #000000 4px 4px 4px 1px;
+ }
+
+ .card-section h2 {
+  color: #000000;
+  text-shadow: #000000 0.1px 0px 1px;
+ }
+
+ h2 {
+  font-size: 28px;
+  text-align: center;
+ }
+
+ h1 {
+  font-family: var(--font-accent);
+  font-weight: 800;
+  font-size: 56px;
+  text-align: center;
+  color: #ffd479;
+ }
+
+ .card-section p {
+  margin-top: 40px;
+  font-size: 18px;
+ }
+
+ /* Media query для планшетов */
+ @media (max-width: 1024px) {
+  .profile-card {
+  flex-direction: column; /* Изменяем направление на столбец */
+  height: auto; /* Автоматическая высота */
+  width: 90%; /* Увеличиваем ширину */
+  }
+
+  .card-section {
+  width: 80%; /* Секции занимают большую часть ширины */
+  margin-bottom: 20px; /* Добавляем отступ снизу */
+  }
+ }
+
+ /* Media query для мобильных устройств */
+ @media (max-width: 768px) {
+  .profile-container {
+  padding: 20px; /* Уменьшаем отступы */
+  }
+
+  h1 {
+  font-size: 40px; /* Уменьшаем размер заголовка */
+  }
+
+  .card-section {
+  width: 95%; /* Секции занимают еще большую часть ширины */
+  padding: 15px; /* Уменьшаем внутренние отступы */
+  }
+
+  .card-section p {
+  font-size: 16px; /* Уменьшаем размер шрифта текста */
+  margin-top: 20px; /* Уменьшаем отступ сверху */
+  }
+ }

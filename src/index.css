@@ -1,0 +1,16 @@
+@import "./assets/fonts/bebasneue/bebasneue.css";
+@import "/src/assets/fonts/roboto/roboto.css";
+
+@import "/src/styles/base/base.module.css";
+
+@import "/src/styles/blocks/button.module.css";
+@import "/src/styles/blocks/card-group.module.css";
+@import "/src/styles/blocks/card-trainer.module.css";
+@import "/src/styles/blocks/contacts.module.css";
+@import "/src/styles/blocks/footer.css";
+@import "/src/styles/blocks/form.module.css";
+@import "/src/styles/blocks/header.module.css";
+@import "/src/styles/blocks/section-beast.module.css";
+@import "/src/styles/blocks/section.css";
+@import "/src/styles/news/news.module.css";
+@import "/src/styles/registration/registration.css";

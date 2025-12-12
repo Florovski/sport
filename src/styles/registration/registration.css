@@ -1,0 +1,57 @@
+/* RegistrationForm.css */
+.registration-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Занимает всю высоту экрана */
+    background-color: #1F2A32; /* Тёмный фон */
+    color: #d0b25c; /* Золотистый цвет текста */
+    font-family: var(--font-base);
+  }
+  
+  .registration-form {
+    width: 300px;
+    padding: 5px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group {
+    margin-bottom: 30px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #d0b25c;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d0b25c;
+    border-radius: 20px;
+    background-color: transparent;
+    color: #fff;
+  }
+  
+  .register-button, .login-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    background-color: #d0b25c;
+    color: #282c34;
+    cursor: pointer;
+    margin-top: 16px;
+    width: 300px;
+  }
+  
+  .register-button:hover, .login-button:hover {
+    background-color: #b39547;
+  }
+  h1{
+    font-size: 30px;
+    font-weight: bold;
+  }

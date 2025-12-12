@@ -1,0 +1,113 @@
+.news-container {
+  max-width: 720px;
+  margin: 46px auto 60px auto;
+  background: #232b32;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px #161b227a;
+  padding: 40px 28px;
+}
+
+.news-title {
+  text-align: center;
+  color: #ffd452;
+  font-size: 2.25em;
+  margin-bottom: 38px;
+  letter-spacing: 1.3px;
+  font-family: 'Montserrat', 'Arial', sans-serif;
+}
+
+.news-post {
+  background: #2b333c;
+  border-radius: 13px;
+  margin-bottom: 22px;
+  padding: 20px 24px 17px 24px;
+  box-shadow: 0 2px 18px #191e257a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.news-main {
+  flex: 1;
+  min-width: 1px;
+  margin-right: 16px;
+}
+
+.news-post-title {
+  color: #ffe57f;
+  font-size: 1.2em;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.news-post-body {
+  color: #e9f0fc;
+  font-size: 1.04em;
+  margin-bottom: 4px;
+}
+
+.news-actions button {
+  margin-left: 10px;
+  margin-bottom: 7px;
+  background: #ffd452;
+  color: #232c37;
+  border: none;
+  padding: 6px 13px;
+  border-radius: 9px;
+  font-weight: bold;
+  box-shadow: 0 1px 6px #191d2525;
+  cursor: pointer;
+  transition: background .15s;
+  font-size: 1.05em;
+}
+
+.news-actions button:hover {
+  background: #ffecb0;
+}
+
+.add-btn {
+  display: block;
+  margin: 0 auto 26px auto;
+  font-size: 1.15em;
+  background: #39ae70;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 15px;
+  border: none;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #161d2522;
+  transition: background .18s;
+}
+
+.add-btn:hover {
+  background: #41d88a;
+}
+
+.admin-panel {
+  background: #2f3841;
+  border-radius: 10px;
+  padding: 18px 22px 12px 22px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 11px #181b1e24;
+  color: #ffe08d;
+  font-size: 1.15em;
+  font-weight: 600;
+  text-align: center;
+}
+
+.edit-input {
+  margin-bottom: 7px;
+  border-radius: 8px;
+  border: 1px solid #ffe08d;
+  padding: 7px 14px;
+  background: #232b32;
+  color: #ffe08d;
+  font-size: 1em;
+  width: 90%;
+  margin-right: 7px;
+}
+
+::-webkit-input-placeholder { color: #ffd45299; }
+::-moz-placeholder { color: #ffd45299; }
+:-ms-input-placeholder { color: #ffd45299; }
+::placeholder { color: #ffd45299; }
